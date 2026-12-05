@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Management System</h1>
+
+        <h2>Add Student</h2>
+        <div class="box">
+            <input type="text" id="studentId" placeholder="Student ID">
+            <input type="text" id="name" placeholder="Name">
+            <input type="email" id="email" placeholder="Email">
+            <input type="number" id="marks" placeholder="Marks (0-100)">
+            <button id="addBtn">Add Student</button>
+            <p id="message"></p>
+        </div>
+
+        <h2>Search Student</h2>
+        <div class="box">
+            <input type="text" id="searchId" placeholder="Enter Student ID">
+            <button id="searchBtn">Search</button>
+            <button id="showAllBtn">Show All</button>
+        </div>
+
+        <h2>Result</h2>
+        <div class="box">
+            <p>Average Marks: <span id="average">0.00</span></p>
+            <p>Status: <span id="status">-</span></p>
+        </div>
+
+        <h2>All Students</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Marks</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="studentTable"></tbody>
+        </table>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
